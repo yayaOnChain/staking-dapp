@@ -13,7 +13,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -24,10 +23,6 @@ dist-ssr
 *.sw?
 
 # Environment variables
-.env
-.env.local
-.env.development
-.env.production
 .env.hardhat
 
 # Hardhat
@@ -48,3 +43,7 @@ contract-addresses*.json
 
 # Coverage report
 coverage
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
